@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Login</title>
+    <style>
+      /* Make logo responsive */
+      .sec-left {
+        width: 100%;
+        max-width: 150px;
+        height: auto;
+        padding-left: 60px;
+        padding-top: 50px;
+      } /* Make chairperson image responsive */
+      .sec-img {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        padding-left: 30px;
+      } /* Left section container */
+      .left-section {
+        width: 50%;
+        background-color: #588cd8;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      } /* Right section */
+      .right-section {
+        width: 50%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .input-box {
+  position: relative;
+  width: 280px;
+}
+
+.input-box input {
+  width: 70%;
+  padding: 10px 40px 10px 40px; /* space for icon */
+  border: 1px solid #BDBDBD;
+  border-radius: 4px;
+  color: #757575;
+}
+
+.input-box img {
+  position: absolute;
+  top: 50%;
+  left: 10px;     /* icon left position */
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+}
+
+.input-box .eye-icon {
+  left: auto;
+  right: 10px; /* eye icon on right side */
+}
+    </style>
+  </head>
+  <body>
+    <div style="display: flex">
+      <!-- LEFT SIDE -->
+      <div class="left-section">
+        <a href="#">
+          <img src="../images/logo.svg" alt="logo" class="sec-left" />
+        </a>
+        <img src="../images/chairperson.svg" alt="chairperson" class="sec-img" />
+      </div>
+      <!-- RIGHT SIDE -->
+      <div class="right-section">
+        <div style=" max-width: 400px;
+  width: 75%;
+  text-align: left;">
+        <h1 style="color: #588cd8; display: flex; justify-content: start;">
+          Welcome Back :)
+        </h1>
+        <p style="max-width: 140px; color: #588cd8">
+          Please enter your login details below!
+        </p>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+
+  <!-- Email Field -->
+  <div class="input-box">
+    <img src="../images/mail.svg" alt="mail">
+    <input id="email" type="email" placeholder="Enter your email here" required>
+  </div>
+
+  <!-- Password Field -->
+  <div class="input-box">
+    <img src="../images/lock.svg" alt="password">
+    <input id="password" type="password" placeholder="Enter your password" required>
+    <img src="../images/eye.svg" class="eye-icon" alt="show password">
+  </div>
+
+</div>
+        <a
+          href="../src/forgetpassword.html"
+          style="color: #588cd8; text-decoration: none; padding-left: 185px"
+          >Forgot Password?</a
+        >
+        <div>
+          <button
+            id="loginBtn"
+            type="submit"
+              style="
+                width: 300px;
+                color: white;
+                padding: 10px;
+                background-color: #588cd8;
+                border: none;
+                border-radius: 4px;
+              "
+            >
+              Login
+            </button>
+        </div>
+      </div>
+    </div>
+    <script src="../dist/renderer/page/index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Login</title>
+    <style>
+      /* Make logo responsive */
+      .sec-left {
+        width: 100%;
+        max-width: 150px;
+        height: auto;
+        padding-left: 60px;
+        padding-top: 50px;
+      } /* Make chairperson image responsive */
+      .sec-img {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        padding-left: 30px;
+      } /* Left section container */
+      .left-section {
+        width: 50%;
+        background-color: #588cd8;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      } /* Right section */
+      .right-section {
+        width: 50%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .input-box {
+        position: relative;
+        width: 280px;
+      }
+
+      .input-box input {
+        width: 70%;
+        padding: 10px 40px 10px 40px; /* space for icon */
+        border: 1px solid #bdbdbd;
+        border-radius: 4px;
+        color: #757575;
+      }
+
+      .input-box img {
+        position: absolute;
+        top: 50%;
+        left: 10px; /* icon left position */
+        transform: translateY(-50%);
+        width: 18px;
+        height: 18px;
+      }
+
+      .input-box .eye-icon {
+        left: auto;
+        right: 10px; /* eye icon on right side */
+      }
+
+      .otp-inputs {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+      .otp-inputs input {
+        width: 60px;
+        height: 60px;
+        text-align: center;
+        font-size: 24px;
+        border: 1px solid #bdbdbd;
+        border-radius: 8px;
+        outline: none;
+        transition: border 0.3s;
+      }
+      .otp-inputs input:focus {
+        border: 2px solid #588cd8;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="display: flex">
+      <!-- LEFT SIDE -->
+      <div class="left-section">
+        <a href="#">
+          <img src="../images/logo.svg" alt="logo" class="sec-left" />
+        </a>
+        <img
+          src="../images/chairperson.svg"
+          alt="chairperson"
+          class="sec-img"
+        />
+      </div>
+      <!-- RIGHT SIDE -->
+      <div class="right-section">
+        <div style="max-width: 400px; width: 75%; text-align: left">
+          <h1 style="color: #588cd8; display: flex; justify-content: start">
+            Enter OTP
+          </h1>
+          <p style="max-width: 200px; color: #588cd8">
+            Please enter OTP we’ve send to warren.wade@example.com
+          </p>
+        </div>
+        <div class="otp-inputs">
+          <input type="text" maxlength="1" class="otp" />
+          <input type="text" maxlength="1" class="otp" />
+          <input type="text" maxlength="1"  class="otp"/>
+          <input type="text" maxlength="1"  class="otp"/>
+        </div>
+        <span style="color: #588CD8; padding-left: 100px;">Didn’t Receive Code?00:00</span>
+        <div>
+          
+            <button
+            id="verifyBtn"
+              style="
+                width: 300px;
+                color: white;
+                padding: 10px;
+                background-color: #588cd8;
+                border: none;
+                border-radius: 4px;
+              "
+            >
+              Next
+            </button>
+        </div>
+            <div id="errorBox"></div>
+
+      </div>
+    </div>
+   <script src="../dist/renderer/page/otp.js">
+</script>
+
+  </body>
+</html>
